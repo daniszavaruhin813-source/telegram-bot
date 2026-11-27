@@ -19,3 +19,5 @@ new_sqlite_classes = ["BotCoordinator"]
 
 [triggers]
 crons = ["* * * * *"]
+[vars]
+WEBHOOK_SECRET = "mySecretKey1234567890abcdefghij"
