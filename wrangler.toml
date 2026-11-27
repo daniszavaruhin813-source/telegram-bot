@@ -8,3 +8,14 @@ directory = "./public"
 [[kv_namespaces]]
 binding = "BOT_KV"
 id = "d97412479b8b49acbb11d0a5a659f443"
+
+[[durable_objects.bindings]]
+name = "BOT_STATE"
+class_name = "BotCoordinator"
+
+[[migrations]]
+tag = "v2-durable-state"
+new_sqlite_classes = ["BotCoordinator"]
+
+[triggers]
+crons = ["* * * * *"]
