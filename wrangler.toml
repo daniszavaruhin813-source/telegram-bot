@@ -6,5 +6,5 @@ main = "dist/index.js"
 directory = "./dist"
 
 [[kv_namespaces]]
-binding = "ENTER-KV-ID" 
+binding = "BOT_KV" 
 id = "58ce3c0bff6e60b00d037562b4ede10c"
