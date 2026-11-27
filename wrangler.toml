@@ -1,0 +1,10 @@
+name = "telegram-bot"
+compatibility_date = "2024-01-01"
+main = "src/index.js"
+
+[assets]
+directory = "./public"
+
+[[kv_namespaces]]
+binding = "BOT_KV"
+id = "d97412479b8b49acbb11d0a5a659f443"
